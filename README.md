@@ -1,6 +1,6 @@
-# Smart Gladiator — Custom Camera Task
+# Custom Camera Task
 
-Android interview task: custom CameraX screen in a Fragment, with captured thumbnails synced across **two** horizontal RecyclerViews (Activity + Fragment).
+Custom CameraX screen in a Fragment, with captured thumbnails synced across **two** horizontal RecyclerViews (Activity + Fragment).
 
 ## How to run
 
