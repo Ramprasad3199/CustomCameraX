@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Smart Gladiator Ramprasad</string>
+    <string name="custom_camera_title">Custom Camera</string>
+    <string name="more_options">More options</string>
+    <string name="activity_gallery_label">Activity gallery</string>
+    <string name="captured_image_thumbnail">Captured image thumbnail</string>
+    <string name="delete_image">Delete image</string>
+    <string name="capture_image">Capture image</string>
+    <string name="capture_label">Capture</string>
+    <string name="open_gallery">Open gallery</string>
+    <string name="switch_camera">Switch camera</string>
+    <string name="camera_permission_required">Camera permission is required.\nTap here to grant access.</string>
+    <string name="camera_permission_denied">Camera permission denied. Enable it in Settings to capture photos.</string>
+    <string name="camera_start_error">Unable to start camera. Please try again.</string>
+    <string name="camera_not_ready">Camera is not ready yet.</string>
+    <string name="capture_success">Photo captured</string>
+    <string name="capture_error">Failed to capture photo. Please try again.</string>
+    <string name="no_images_yet">No captured images yet</string>
+    <string name="captured_images_placeholder">Captured images show here</string>
+</resources>
