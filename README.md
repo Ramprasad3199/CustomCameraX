@@ -2,6 +2,11 @@
 
 Custom CameraX screen in a Fragment, with captured thumbnails synced across **two** horizontal RecyclerViews (Activity + Fragment).
 
+## 📸 Screenshots
+<img width="1404" height="720" alt="Custom Camera" src="https://github.com/user-attachments/assets/344d0cb9-0b73-40a9-a92d-2a990eb95a1e" />
+
+
+
 ## How to run
 
 1. Open the project in Android Studio.
