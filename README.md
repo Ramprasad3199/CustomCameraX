@@ -72,7 +72,6 @@ Capture → save file → Uri → SharedImageViewModel
 
 - Runtime `CAMERA` permission via `ActivityResultContracts.RequestPermission`
 - Denied permission: message UI + disabled capture; tap message to retry
-- Camera bind / capture failures: Toast + log (no crash)
 
 ## Tech stack
 
